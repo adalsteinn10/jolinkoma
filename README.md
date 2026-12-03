@@ -1,2 +1,5 @@
-# jolinkoma
-Jólapeysudagurinn 2026
+# Jólinkoma
+
+#### Jólapeysudagurinn 2026
+
+Venjulegur texti er í p
