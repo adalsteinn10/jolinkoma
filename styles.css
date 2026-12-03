@@ -1,0 +1,234 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.4;
+    background-color: #2d2a16;
+    color: #eddbc1;
+    margin:0;
+}
+/* efnisyfirlit (menu) */
+.topnav {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+    background-color: #ACBEC8;
+}
+.topnav a:link {
+    display: block;
+    padding: .5rem 1rem;
+    text-decoration: none;
+    background-color: inherit;
+    color: #2d2a16;
+}
+.topnav a:visited {
+    color: #524a1c;
+}
+.topnav a:active,
+.topnav a:hover {
+    background-color: #8d3428;
+    color: #F3D186;
+}
+h1, h2, h3 {
+    margin: 1rem 0 0 0;
+}
+.container {
+    margin: 0 1rem;
+}
+header {
+    padding: 0;
+}
+header h1 {
+  font-family: "Libre Bodoni", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: oblique;
+  font-size: 2rem;
+  text-align: center;
+  text-shadow: -2px 0px 7px rgba(255, 255, 255, 1);
+  color: #F3D186;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+picture img {
+    display: block;
+}
+.grid1 {
+	display: grid;
+	grid-template-areas: 
+	"article"
+    "aside";
+}
+.article {
+    grid-area: article;
+}
+.aside-menu {
+    grid-area: aside-menu;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.bodoni {
+    display: flex;
+    flex-flow: row;
+    justify-content: space-between;
+}
+.bodoni h1 {
+    font-family: "Libre Bodoni", serif;
+    font-size: 3rem;
+}
+
+blockquote {
+    border-left: 5px solid #8D3428;
+    padding-left: 1rem;
+    font-family: "Libre Bodoni", serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 1.3rem;
+}
+.aside-menu a {
+    padding: 4px 8px;
+}
+.sticky-menu {
+    display: block;
+    position: sticky;
+    top:0;
+}
+
+/* tenglar body */
+a:link {
+    color:#F3D186;
+}
+a:visited {
+    color: #F3D186;
+}
+/* footer */
+footer {
+    border-bottom: 1px solid #8D3428;
+    padding-bottom: 1rem;
+}
+footer ul {
+    margin: 0;
+    padding: 0;
+}
+footer li {
+    list-style-type: none;
+} 
+footer details a:link {
+    display: block;
+    margin-bottom: 4px;
+    text-decoration: none;
+    background-color: inherit;
+}
+footer details dd:before,
+footer details a:before {
+    content: "✯ "
+}
+footer details a:hover {
+    text-decoration: underline;
+    color: white;
+}
+footer details {
+    margin-top: 2rem;
+}
+footer summary {
+    font-weight: 600;
+}
+
+.center {
+    text-align: center;
+}
+.right {
+    text-align: right;
+    padding-right: 1rem;
+}
+
+code {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    padding: 0 1rem;
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+}
+figure {
+    margin:0;
+    padding:0;
+}
+/********** viðmið ****************/
+
+@media screen and (min-width:37.5rem){
+.aside-menu {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 3rem;
+    row-gap: 2rem;
+    }
+    .col-3 {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media screen and (min-width:48rem){
+    .container {
+        max-width: 42rem; /*ath*/
+        margin: auto;
+    }
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    aside {
+        position: sticky;
+        top:0;
+    }
+
+}
+@media screen and (min-width:60rem){
+    .container {
+        max-width: 56rem; /*ath*/
+        margin: auto;
+    }
+    .grid1 {
+        grid-template-areas: 
+        "aside article article";
+        column-gap: 3rem;
+    }
+    .aside-menu {
+        grid-template-columns: 1fr;
+        column-gap: 0;
+    }
+    .aside-menu:first-child {
+        margin-top: 2rem;
+    }
+}
+@media screen and (min-width:80rem) {
+    body {
+        font-size: 1.2rem;
+        line-height: 1.5;
+    }
+    header h1 {
+        font-size: 4rem;
+        line-height: 1;
+    }    
+    .container {
+        max-width: 60rem; /*ath*/
+        margin: auto;
+    }
+}
+@media screen and (min-width:100rem){
+    header h1 {
+        padding: 2rem;
+    }
+    .topnav a:link {
+        padding: .5rem 2rem;
+    }
+    .topnav a:last-child {
+        padding: .5rem 5rem .5rem 1rem;
+    }
+}
